@@ -1,0 +1,8 @@
+# C
+stats.exe
+
+# Python
+__pycache__/
+
+# Editor
+.vscode/
